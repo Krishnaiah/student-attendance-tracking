@@ -8,7 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/allocations")
-@CrossOrigin
+@CrossOrigin(origins = "*")
 public class SubjectAllocationController {
     private final SubjectAllocationRepository repository;
     public SubjectAllocationController(SubjectAllocationRepository repository) { this.repository = repository; }

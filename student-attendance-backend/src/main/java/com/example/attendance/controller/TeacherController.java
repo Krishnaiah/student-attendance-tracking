@@ -8,7 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/teachers")
-@CrossOrigin
+@CrossOrigin(origins = "*")
 public class TeacherController {
     private final TeacherRepository repository;
     public TeacherController(TeacherRepository repository) { this.repository = repository; }

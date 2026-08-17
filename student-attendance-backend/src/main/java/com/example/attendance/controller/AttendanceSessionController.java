@@ -8,7 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/sessions")
-@CrossOrigin
+@CrossOrigin(origins = "*")
 public class AttendanceSessionController {
     private final AttendanceSessionRepository repository;
     public AttendanceSessionController(AttendanceSessionRepository repository) { this.repository = repository; }
