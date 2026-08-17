@@ -30,7 +30,7 @@ public class SubjectAllocationController {
     @PutMapping("/{id}")
     public ResponseEntity<SubjectAllocation> update(@PathVariable Long id, @RequestBody SubjectAllocation value) {
         if (!repository.existsById(id)) return ResponseEntity.notFound().build();
-        value.setSubjectAllocationId(id);
+        value.setAllocationId(id);
         return ResponseEntity.ok(repository.save(value));
     }
 

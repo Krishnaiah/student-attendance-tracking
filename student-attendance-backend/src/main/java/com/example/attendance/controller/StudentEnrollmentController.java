@@ -30,7 +30,7 @@ public class StudentEnrollmentController {
     @PutMapping("/{id}")
     public ResponseEntity<StudentEnrollment> update(@PathVariable Long id, @RequestBody StudentEnrollment value) {
         if (!repository.existsById(id)) return ResponseEntity.notFound().build();
-        value.setStudentEnrollmentId(id);
+        value.setEnrollmentId(id);
         return ResponseEntity.ok(repository.save(value));
     }
 

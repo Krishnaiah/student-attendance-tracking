@@ -30,7 +30,7 @@ public class AttendanceSessionController {
     @PutMapping("/{id}")
     public ResponseEntity<AttendanceSession> update(@PathVariable Long id, @RequestBody AttendanceSession value) {
         if (!repository.existsById(id)) return ResponseEntity.notFound().build();
-        value.setAttendanceSessionId(id);
+        value.setSessionId(id);
         return ResponseEntity.ok(repository.save(value));
     }
 
