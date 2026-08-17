@@ -1,0 +1,7 @@
+student-attendance-frontend/node_modules/
+student-attendance-frontend/dist/
+
+backend/target/
+
+.env
+*.env
