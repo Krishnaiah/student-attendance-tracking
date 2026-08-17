@@ -1,13 +1,12 @@
-FROM eclipse-temurin:17-jdk
+FROM maven:3.9-eclipse-temurin-17
 
 WORKDIR /app
 
-COPY . .
+COPY pom.xml .
+COPY src ./src
 
-RUN chmod +x mvnw
+RUN mvn clean package -DskipTests
 
-RUN ./mvnw clean package -DskipTests
-
-EXPOSE 8080
+EXPOSE 9090
 
 CMD ["sh", "-c", "java -jar target/*.jar"]
